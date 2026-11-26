@@ -1,0 +1,19 @@
+# Godot önbelleği
+.godot/
+
+# Geçici dosyalar ve dışa aktarım çıktıları
+*.tmp
+export/
+# user:// çıktıları (proje içine kopyalanırsa)
+user/
+
+# Python
+__pycache__/
+*.pyc
+
+# Makineye özel başlatıcı (mutlak yol içerir)
+*.desktop
+
+# Yerel ayarlar ve gizli dosyalar
+.claude/settings.local.json
+.env
